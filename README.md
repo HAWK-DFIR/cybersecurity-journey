@@ -12,7 +12,7 @@ Welcome to my public cybersecurity portfolio! As an entry-level cybersecurity st
 
 ---
 
-## 🚩 Phase 1: OverTheWire Bandit (Levels 0–15)
+## 🚩 Phase 1: OverTheWire Bandit (Levels 0-3)
 **Focus:** Mastering SSH connections, Linux filesystem navigation, text processing, archive extraction, and basic network sockets.
 
 ### 🧰 Commands & Tools Mastered
